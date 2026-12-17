@@ -1,2 +1,2 @@
 # codecrafters-redis-python
-Building my own redis in python
+Redis implementation from scratch using Python
